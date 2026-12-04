@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:04/12/26
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,11 +18,64 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+~~~
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <header>
+      <p class="eyebrow">QUICK MATH</p>
+      <h1>Calculator</h1>
+    </header>
+    <section class="display" aria-label="Calculator display">
+      <div id="previous" class="previous"></div>
+      <output id="current" class="current" aria-live="polite">0</output>
+    </section>
+    <section class="keys" aria-label="Calculator keys">
+      <button class="utility" data-action="clear">AC</button>
+      <button class="utility" data-action="delete">DEL</button>
+      <button class="operator" data-value="%">%</button>
+      <button class="operator" data-value="/">÷</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button class="operator" data-value="*">×</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button class="operator" data-value="-">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button class="operator" data-value="+">+</button>
+
+      <button class="zero" data-value="0">0</button>
+      <button data-value=".">.</button>
+      <button class="equals" data-action="equals">=</button>
+    </section>
+    <p class="hint">Tip: You can also use your keyboard.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
+~~~
 
 
 
 ## OUTPUT
 
+![alt text](<../Screenshot 2026-12-04 204940.png>)
+![alt text](<../Screenshot 2026-12-04 205057.png>)
 
 ## RESULT
 
