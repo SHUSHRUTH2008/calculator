@@ -73,9 +73,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT
-
-![alt text](<../Screenshot 2026-12-04 204940.png>)
-![alt text](<../Screenshot 2026-12-04 205057.png>)
+![alt text](<Screenshot 2026-12-04 204940.png>)
+![alt text](<Screenshot 2026-12-04 205057.png>)
 
 ## RESULT
 
